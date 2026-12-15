@@ -1,0 +1,6 @@
+kelas_dikeluarkan,n_ood,top1_ood_rata2,top1_dalam_rata2,AUROC
+Kawung,613,0.68,0.8793,0.949
+Megamendung,390,0.7074,0.8918,0.9179
+Parang,759,0.6958,0.8642,0.9147
+Sekarjagad,324,0.7295,0.8764,0.8854
+Truntum,272,0.7084,0.8745,0.9194

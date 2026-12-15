@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -ex
+cd "$(dirname "$0")"
+mkdir -p /results
+# Data galeri berada di /data (folder data Code Ocean), bukan di dalam /code.
+export BATIK_DATA=/data
+python -u check_environment.py
+BATIK_OUT=/results python -u calibrate.py
+python -u test_logic.py | tee /results/test_logic.txt

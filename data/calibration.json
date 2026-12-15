@@ -1,0 +1,20 @@
+{
+ "alpha": 0.8,
+ "ambang_tidak_yakin": 0.7,
+ "ambang_cukup_mirip": 0.75,
+ "dalam_distribusi_lolos_tidak_yakin": 0.9514418999151824,
+ "luar_distribusi_lolos_tidak_yakin": 0.5144189991518235,
+ "dalam_distribusi_lolos_cukup_mirip": 0.8668363019508057,
+ "luar_distribusi_lolos_cukup_mirip": 0.19720101781170485,
+ "auroc_gabungan": 0.9215641617774963,
+ "auroc_per_kelas": {
+  "Kawung": 0.949,
+  "Megamendung": 0.9179,
+  "Parang": 0.9147,
+  "Sekarjagad": 0.8854,
+  "Truntum": 0.9194
+ },
+ "n_dalam": 9432,
+ "n_luar": 2358,
+ "catatan": "Dihitung dari citra dataset sendiri. Foto kamera pengguna cenderung lebih rendah skornya, sehingga ambang ini tidak menjamin ketepatan pada foto lapangan."
+}

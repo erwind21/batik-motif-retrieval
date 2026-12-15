@@ -1,0 +1,43 @@
+{
+ "_catatan": "Draf kartu informasi. Setiap klaim hanya berasal dari sumber yang tertera. Status: 'cukup' bila dua sumber sejalan, 'perlu verifikasi' bila satu sumber populer atau ada teori berbeda.",
+ "Kawung": {
+  "daerah": "Yogyakarta",
+  "ciri_visual": "Susunan bulat atau lonjong simetris yang menyerupai buah kawung (aren), sering dengan titik di tengah.",
+  "makna": "Dikaitkan dengan kesucian, keseimbangan, kebijaksanaan, dan wibawa.",
+  "catatan": "Asal bentuk diperdebatkan: ada yang mengaitkannya dengan buah aren, ada yang dengan bunga teratai. Disebut dahulu motif larangan keraton, tetapi tanpa tahun dan tokoh pencipta yang terverifikasi.",
+  "status": "perlu verifikasi",
+  "sumber": ["https://www.indonesia.travel/in/en/destination/java/yogyakarta/batik-kawung", "https://en.wikipedia.org/wiki/Indonesian_batik_patterns"]
+ },
+ "Megamendung": {
+  "daerah": "Cirebon, Jawa Barat",
+  "ciri_visual": "Gambar awan bergumpal yang datar dan melebar horizontal, dengan gradasi warna.",
+  "makna": "Awan dikaitkan dengan kesabaran dan ketenangan. Sumber populer menyebut tujuh lapis gradasi untuk tujuh lapis langit.",
+  "catatan": "Penjelasan sejarah, termasuk pengaruh budaya Tionghoa, dan jumlah gradasi berasal dari artikel populer. Perlu sumber akademik sebelum ditampilkan sebagai fakta.",
+  "status": "perlu verifikasi",
+  "sumber": ["https://www.indonesia.travel/id-id/travel-ideas/culture/batik-motif-mega-mendung/", "https://en.wikipedia.org/wiki/Indonesian_batik_patterns"]
+ },
+ "Parang": {
+  "daerah": "Jawa (tradisi keraton Mataram)",
+  "ciri_visual": "Pola diagonal berulang berbentuk huruf S yang saling berkaitan, dengan kemiringan sekitar 45 derajat.",
+  "makna": "Dikaitkan dengan kekuatan, keberanian, dan kesinambungan.",
+  "catatan": "Asal nama dan pencipta berupa teori (pedang, lereng, atau ombak laut yang diamati Panembahan Senapati). Disebut batik larangan keraton. Tampilkan sebagai 'menurut sejumlah sumber'.",
+  "status": "perlu verifikasi",
+  "sumber": ["https://sonobudoyo.jogjaprov.go.id/en/tulisan/read/sejarah-batik-parang", "https://en.wikipedia.org/wiki/Indonesian_batik_patterns"]
+ },
+ "Sekarjagad": {
+  "daerah": "Jawa (kajian estetika meneliti gaya Yogyakarta)",
+  "ciri_visual": "Banyak ragam hias dalam satu kain, tersusun seperti peta pulau-pulau, memadukan unsur simetris dan asimetris, dengan ragam hias lain tertanam di dalamnya.",
+  "makna": "Dua tafsir: keindahan dan keragaman dunia, atau 'sekar' (bunga) dan 'jagad' (dunia).",
+  "catatan": "Asal daerah dan pencipta tidak ditegaskan oleh sumber yang saya periksa. Jangan tampilkan sebagai 'asli dari' satu kota.",
+  "status": "perlu verifikasi",
+  "sumber": ["https://journal.lppmunindra.ac.id/index.php/Jurnal_Desain/article/view/20439", "https://en.wikipedia.org/wiki/Indonesian_batik_patterns"]
+ },
+ "Truntum": {
+  "daerah": "Keraton Jawa (Surakarta)",
+  "ciri_visual": "Taburan bunga kecil berbentuk bintang yang tersebar teratur.",
+  "makna": "Dikaitkan dengan cinta yang tulus dan setia; nama dikaitkan dengan kata 'nuntun' (menuntun).",
+  "catatan": "Kisah penciptaan oleh Kanjeng Ratu Kencana (permaisuri Paku Buwono III) berasal dari sumber populer. Naskah akademik yang saya periksa tidak membahasnya, jadi tampilkan sebagai kisah yang beredar.",
+  "status": "perlu verifikasi",
+  "sumber": ["https://journal.unnes.ac.id/sju/sutasoma/article/view/51542", "https://en.wikipedia.org/wiki/Indonesian_batik_patterns"]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "alpha_default": 0.8,
+ "alpha_per_fold": {
+  "0": 0.8,
+  "1": 0.8,
+  "2": 0.8,
+  "3": 0.9
+ },
+ "classes": [
+  "Kawung",
+  "Megamendung",
+  "Parang",
+  "Sekarjagad",
+  "Truntum"
+ ],
+ "gallery_size": 2358,
+ "mobilenet_dim": 1280,
+ "lbp_dim": 54,
+ "fusion": "skor = alpha * kosinus_MobileNetV2 + (1 - alpha) * kosinus_LBP",
+ "catatan": "Galeri aplikasi = seluruh citra unik. Skor kemiripan bukan probabilitas. Gambar yang ada di galeri akan mengembalikan dirinya sendiri."
+}
