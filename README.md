@@ -17,7 +17,7 @@ Bobot ImageNet MobileNetV2 diunduh otomatis pada pencarian pertama.
 ## Isi
 - `streamlit_app.py` antarmuka; `retrieval.py` logika pencarian dan keyakinan; `batik_features.py` ekstraksi fitur (identik dengan eksperimen, diuji kesetaraannya dengan kosinus 1,0).
 - `data/` fitur galeri (2.358 citra unik), label, konfigurasi, kartu motif bersumber (`motif_info.json`), hasil kalibrasi (`calibration.json`).
-- `data/thumbs.zip` gambar mini galeri (satu berkas). `results/` ringkasan hasil penelitian (CSV).
+- `data/thumbs.zip` gambar mini 128 px (cadangan); `thumbs_hd_*.zip` gambar mini 224 px. `ui.py` tampilan, `fonts/` font Fraunces dan Figtree (lisensi OFL). `results/` ringkasan hasil penelitian (CSV).
 - `calibrate.py` menghitung ambang "tidak yakin" (leave-one-class-out) dari fitur galeri. `test_logic.py` menguji pencarian.
 - `run` dan `check_environment.py` untuk Code Ocean (Reproducible Run).
 
