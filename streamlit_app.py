@@ -162,8 +162,16 @@ with tab_cari:
                     frame = []
                     for name in ('LBP', 'MobileNetV2', 'Fusi'):
                         o, sc = result[name]
-                        frame.append({'Metode': name, 'Terdekat': G['meta'].label.values[int(o[0])], 'Skor': ui.fmt(sc[0])})
-                    st.table(pd.DataFrame(frame))
+                        labels = G['meta'].label.values[o]
+                        counts = pd.Series(labels).value_counts()
+                        frame.append({'Metode': name, 'Citra teratas': labels[0],
+                                      'Motif pada 10 teratas': ', '.join(f'{k} {n}' for k, n in counts.items()),
+                                      'Skor teratas': ui.fmt(sc[0])})
+                    st.table(pd.DataFrame(frame).set_index('Metode'))
+                    st.markdown('<p class="catatan">Skor antarmetode tidak bisa dibandingkan langsung. Pada LBP, dua citra yang '
+                                'berbeda motif pun umumnya mendapat skor sekitar 0,96, sehingga 0,99 belum tentu berarti motifnya sama. '
+                                f'Hasil akhir memakai Fusi: {ui.fmt(ALPHA, 1)} MobileNetV2 dan {ui.fmt(1 - ALPHA, 1)} LBP.</p>',
+                                unsafe_allow_html=True)
 
 with tab_motif:
     st.markdown('<p class="catatan" style="margin-bottom:1rem">Ringkasan dari sumber publik. <b>Belum ditinjau pakar batik.</b> '

@@ -133,7 +133,8 @@ __FONTS__
 .komposisi-ket{ color:var(--kabut); font-size:.92rem; }
 
 /* Kartu hasil */
-.grid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:1rem; }
+.stApp [data-testid="stHeaderActionElements"]{ display:none; }
+.grid{ margin-bottom:1.4rem; display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:1rem; }
 .grid{ perspective:1000px; grid-auto-flow:dense; }
 .grid.hd{ grid-template-columns:repeat(7,1fr); }
 .grid.hd .kartu.juara{ grid-column:span 2; grid-row:span 2; display:flex; flex-direction:column; }
